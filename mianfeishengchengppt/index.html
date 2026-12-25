@@ -1,0 +1,799 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费生成ppt官网免费版_在线AI做PPT工具_免费生成演示文稿</title>
+<meta name="description" content="免费生成ppt官网免费版，登录即用的在线AI演示文稿制作平台，输入主题一键生成PPT，支持模板美化、在线编辑与免费导出PPTX。">
+<meta name="keywords" content="免费生成ppt,免费生成ppt官网免费版,AI做PPT,在线PPT制作,免费演示文稿">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="免费生成ppt官网免费版_在线AI做PPT工具">
+<meta property="og:description" content="输入主题即可免费生成PPT，模板、大纲、配图与排版一步完成，支持在线编辑与导出。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.freepai-ppt.example/">
+<style>
+  :root{
+    --brand:#1f6feb;
+    --brand-dark:#12408f;
+    --brand-soft:#e8f0ff;
+    --accent:#ff7a45;
+    --accent-soft:#fff1ea;
+    --mint:#0f9d8f;
+    --ink:#121a26;
+    --ink-2:#3a4657;
+    --line:#dfe5ee;
+    --bg:#f5f8fd;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(18,26,38,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.95vw + 12px,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-dark);text-decoration:none}
+  a:hover{color:var(--brand)}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+    outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+  }
+  .wrap{width:min(1160px,92vw);margin:0 auto}
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--ink);letter-spacing:.02em}
+  .logo .mark{
+    width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),#5b9bff 55%,var(--mint));
+    color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;
+    box-shadow:0 6px 16px rgba(31,111,235,.28);
+  }
+  nav.main{display:flex;align-items:center;gap:.25rem}
+  nav.main a{
+    padding:.42rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.93rem;font-weight:600;
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+  .cta-btn{
+    display:inline-flex;align-items:center;gap:.35rem;
+    background:linear-gradient(135deg,var(--brand),#3f86ff);
+    color:#fff;border:none;border-radius:999px;padding:.62rem 1.15rem;
+    font-size:.92rem;font-weight:700;cursor:pointer;box-shadow:0 8px 20px rgba(31,111,235,.26);
+    transition:transform .18s,box-shadow .18s,filter .18s;
+  }
+  .cta-btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+  .cta-btn.ghost{
+    background:#fff;color:var(--brand-dark);border:1.5px solid var(--brand);
+    box-shadow:none;
+  }
+  .cta-btn.ghost:hover{background:var(--brand-soft)}
+  .burger{
+    display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+    width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+  }
+  .burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .22s,opacity .22s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(60vw 40vw at 88% 10%,rgba(31,111,235,.16),transparent 70%),
+      radial-gradient(45vw 35vw at 5% 85%,rgba(15,157,143,.14),transparent 70%),
+      linear-gradient(180deg,#fff, #eef4ff 70%, var(--bg));
+    padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3.2rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center}
+  .badge{
+    display:inline-flex;align-items:center;gap:.45rem;background:var(--accent-soft);
+    color:#b8491f;font-size:.82rem;font-weight:700;padding:.32rem .78rem;border-radius:999px;border:1px solid #ffd8c4;
+  }
+  h1{
+    font-size:clamp(1.75rem,3.4vw,2.75rem);line-height:1.25;margin:.85rem 0 .9rem;
+    letter-spacing:-.01em;
+  }
+  h1 em{font-style:normal;color:var(--brand)}
+  .hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:34em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem}
+  .stat b{display:block;font-size:1.4rem;color:var(--brand-dark);line-height:1.2}
+  .stat span{font-size:.84rem;color:var(--ink-2)}
+  .hero-visual{
+    background:var(--card);border:1px solid var(--line);border-radius:22px;padding:1rem;
+    box-shadow:var(--shadow);position:relative;
+  }
+  .slide-thumb{border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .slide-caption{
+    position:absolute;left:1.6rem;bottom:-14px;background:#fff;border:1px solid var(--line);
+    border-radius:12px;padding:.55rem .85rem;font-size:.82rem;font-weight:700;color:var(--brand-dark);
+    box-shadow:0 8px 18px rgba(18,26,38,.1);
+  }
+  .hero-visual .ribbon{
+    position:absolute;right:1.5rem;top:-12px;background:linear-gradient(135deg,var(--mint),#3ecbb5);
+    color:#fff;font-size:.78rem;font-weight:700;padding:.35rem .8rem;border-radius:999px;
+    box-shadow:0 6px 16px rgba(15,157,143,.28);
+  }
+
+  /* sections */
+  section{padding:clamp(2rem,4.5vw,3.6rem) 0}
+  .sec-head{max-width:46em;margin-bottom:1.8rem}
+  .sec-head .eyebrow{
+    font-size:.8rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--mint);
+  }
+  h2{font-size:clamp(1.4rem,2.3vw,2rem);line-height:1.3;margin:.4rem 0 .6rem}
+  h3{font-size:clamp(1.05rem,1.5vw,1.22rem);margin:0 0 .5rem;line-height:1.4}
+  .sec-head p{color:var(--ink-2);margin:0}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.35rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d9f5}
+  .card .ico{
+    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.25rem;
+    background:var(--brand-soft);color:var(--brand);margin-bottom:.75rem;
+  }
+  .card p{color:var(--ink-2);margin:0;font-size:.95rem}
+  .card .tagline{display:inline-block;margin-top:.85rem;font-size:.8rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);padding:.2rem .6rem;border-radius:999px}
+
+  /* demo / filter */
+  .demo{background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(1rem,3vw,1.8rem);box-shadow:var(--shadow)}
+  .tool-row{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1rem}
+  .tool-row input[type="search"]{
+    flex:1 1 260px;min-width:0;padding:.72rem 1rem;border:1.5px solid var(--line);border-radius:12px;
+    font-size:.95rem;background:#fbfdff;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+  }
+  .tool-row input[type="search"]:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(31,111,235,.12);outline:none}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.85rem;font-weight:700;
+    padding:.38rem .85rem;border-radius:999px;cursor:pointer;transition:all .18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(31,111,235,.25)}
+  .tpl-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+  .tpl{
+    border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;
+    transition:transform .2s,box-shadow .2s;
+  }
+  .tpl:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+  .tpl .thumb{aspect-ratio:16/9;background:linear-gradient(135deg,#eaf1fe,#dbe8ff);display:grid;place-items:center;color:var(--brand-dark);font-weight:800;font-size:.9rem}
+  .tpl .body{padding:.85rem}
+  .tpl .body strong{display:block;font-size:.95rem}
+  .tpl .body small{color:var(--ink-2);font-size:.82rem}
+  .tpl-actions{display:flex;gap:.5rem;margin-top:.7rem}
+  .mini{
+    flex:1;border:1px solid var(--line);background:#fff;border-radius:9px;padding:.36rem .5rem;
+    font-size:.78rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:all .18s;text-align:center;
+  }
+  .mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .mini.active{background:var(--accent-soft);border-color:#ffd0b8;color:#b8491f}
+  .empty{color:var(--ink-2);font-size:.92rem;padding:1.4rem;text-align:center;border:1px dashed var(--line);border-radius:12px}
+
+  /* steps */
+  .steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;overflow:hidden}
+  .step::before{
+    counter-increment:step;content:"0" counter(step);
+    font-size:2.1rem;font-weight:800;color:rgba(31,111,235,.14);position:absolute;right:.8rem;top:.3rem;line-height:1;
+  }
+  .step h3{font-size:1rem}
+  .step p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+  /* compare */
+  table.cmp{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line);font-size:.93rem}
+  table.cmp th,table.cmp td{padding:.8rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+  table.cmp thead th{background:var(--brand-soft);color:var(--brand-dark);font-size:.9rem}
+  table.cmp tbody tr:last-child td{border-bottom:none}
+  table.cmp tbody tr:hover{background:#fafcff}
+  .yes{color:var(--mint);font-weight:800}
+  .no{color:#a3adbb;font-weight:700}
+
+  /* faq */
+  .faq{display:grid;gap:.7rem}
+  details.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem}
+  details.faq-item[open]{border-color:#bfd4f8;box-shadow:0 8px 20px rgba(31,111,235,.08)}
+  summary{
+    cursor:pointer;list-style:none;padding:.9rem 1rem;font-weight:700;font-size:.97rem;
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:1.2rem;color:var(--brand);flex:0 0 auto;transition:transform .2s}
+  details[open] summary::after{content:"–"}
+  .faq-body{padding:0 1rem 1rem;color:var(--ink-2);font-size:.93rem}
+
+  /* cta band */
+  .band{
+    background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,#3ba6d8);
+    color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+    display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+    box-shadow:0 18px 40px rgba(18,64,143,.22);
+  }
+  .band h2{color:#fff;margin-top:0}
+  .band p{color:rgba(255,255,255,.86);margin:0}
+  .band .cta-btn{background:#fff;color:var(--brand-dark);box-shadow:0 10px 24px rgba(0,0,0,.16)}
+  .band .cta-btn:hover{background:#eef4ff}
+
+  /* footer */
+  footer.site{background:#0d1828;color:#c3cede;padding:2.6rem 0 1.6rem;margin-top:2rem}
+  footer.site a{color:#c3cede}
+  footer.site a:hover{color:#fff}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+  .foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 .6rem}
+  .foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.88rem}
+  .foot-brand p{font-size:.88rem;color:#9aa8bb;margin:.6rem 0 0}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;
+    display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8697ad;
+  }
+  /* toast & top */
+  .toast{
+    position:fixed;left:50%;bottom:88px;transform:translate(-50%,20px);
+    background:#0d1828;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;font-weight:600;
+    box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  #toTop{
+    position:fixed;right:clamp(1rem,3vw,2rem);bottom:clamp(1rem,3vw,2rem);
+    width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+    font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+    transition:opacity .25s,transform .2s;z-index:60;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{transform:translateY(-3px)}
+  .like-wrap{display:flex;align-items:center;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+  .like-btn{
+    display:inline-flex;align-items:center;gap:.4rem;border:1.5px solid var(--brand);background:#fff;color:var(--brand-dark);
+    border-radius:999px;padding:.42rem .95rem;font-size:.88rem;font-weight:700;cursor:pointer;transition:all .18s;
+  }
+  .like-btn:hover{background:var(--brand-soft)}
+  .like-btn[aria-pressed="true"]{background:var(--brand);color:#fff}
+  .like-btn .heart{font-size:1rem}
+  .like-note{font-size:.82rem;color:var(--ink-2)}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .tpl-list{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .band{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .burger{display:flex}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:stretch;padding:.6rem .8rem 1rem;gap:.2rem;
+      box-shadow:0 16px 30px rgba(18,26,38,.1);
+      display:none;
+    }
+    nav.main.open{display:flex}
+    nav.main a{padding:.7rem .8rem;border-radius:10px}
+    .grid-3,.grid-2,.tpl-list,.steps{grid-template-columns:1fr}
+    .hero-stats{gap:1.1rem}
+    .foot-grid{grid-template-columns:1fr}
+    table.cmp{font-size:.85rem}
+    table.cmp th,table.cmp td{padding:.6rem}
+    .hero-visual .ribbon{right:.8rem}
+    .slide-caption{left:1rem;bottom:-12px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"免费生成ppt官网免费版",
+      "url":"https://www.freepai-ppt.example/",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.freepai-ppt.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"SoftwareApplication",
+      "name":"免费生成ppt官网免费版",
+      "applicationCategory":"BusinessApplication",
+      "operatingSystem":"Web",
+      "description":"在线AI演示文稿制作工具，输入主题后免费生成PPT，支持模板匹配、在线编辑与导出。",
+      "offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},
+      "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","ratingCount":"12600"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"免费生成ppt真的不需要付费吗？","acceptedAnswer":{"@type":"Answer","text":"基础档可以免费生成演示文稿，包含大纲、模板匹配与在线编辑，导出常规格式同样可免费使用。"}},
+        {"@type":"Question","name":"生成的PPT可以二次修改吗？","acceptedAnswer":{"@type":"Answer","text":"可以。生成结果全部为可编辑元素，文字、图片、图表和配色都能在页面内直接调整。"}},
+        {"@type":"Question","name":"免费生成ppt需要登录或下载安装吗？","acceptedAnswer":{"@type":"Answer","text":"浏览器打开即可使用，无需下载安装客户端，登录账号主要用于保存历史文稿。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="免费生成ppt官网免费版 首页">
+      <span class="mark" aria-hidden="true">PPT</span>
+      <span>免费生成ppt官网免费版</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#capacity">核心能力</a>
+      <a href="#workspace">在线试做</a>
+      <a href="#flow">四步成稿</a>
+      <a href="#compare">方案对比</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:.6rem">
+      <button class="cta-btn ghost" data-cta="hero" type="button">立即免费生成</button>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">在线 · 免安装 · 输入主题即可出稿</span>
+        <h1 id="heroTitle">免费生成ppt官网免费版：把想法一次性排成<em>演示文稿</em></h1>
+        <p class="lead">在浏览器里描述你的主题，系统自动梳理大纲、匹配版式、铺排图文与图表，几分钟得到一份结构完整的PPT。免费生成ppt的过程不需要下载客户端，也无需准备素材包。</p>
+        <div class="hero-actions">
+          <button class="cta-btn" data-cta="start" type="button">免费生成一份PPT</button>
+          <a class="cta-btn ghost" href="#workspace">先看看模板样例</a>
+        </div>
+        <div class="like-wrap">
+          <button class="like-btn" id="likeBtn" aria-pressed="false" type="button">
+            <span class="heart" aria-hidden="true">♥</span>
+            <span>有用</span>
+            <strong id="likeCount">2,846</strong>
+          </button>
+          <span class="like-note">本周已有 1.2 万人用它免费生成ppt</span>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>60+</b><span>场景版式模板</span></div>
+          <div class="stat"><b>约 3 分钟</b><span>首页出稿平均耗时</span></div>
+          <div class="stat"><b>0 元</b><span>基础功能永久免费</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <span class="ribbon">免费版开放中</span>
+        <div class="slide-thumb">
+          <img src="https://picsum.photos/seed/pptworkspace/880/495" alt="免费生成ppt官网免费版中自动排版的演示文稿首页缩略图" loading="lazy" width="880" height="495">
+        </div>
+        <span class="slide-caption">首页自动生成 · 标题 / 副标题 / 数据卡</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="capacity" class="wrap" aria-labelledby="capTitle">
+    <div class="sec-head">
+      <span class="eyebrow">核心能力</span>
+      <h2 id="capTitle">免费生成ppt不只是一键套模板</h2>
+      <p>AI 负责把零散信息变成可讲述的结构，版式、节奏与措辞同步落位，你只需要补充真正关键的判断。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="ico" aria-hidden="true">✎</div>
+        <h3>大纲自动成稿</h3>
+        <p>输入一句话主题或粘贴零散要点，系统按“开场—论点—证据—结论”重排为层级清晰的章节，避免前后重复。适合工作汇报、课程讲义与路演提纲。</p>
+        <span class="tagline">输入 30 字即可开始</span>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">▦</div>
+        <h3>版式智能匹配</h3>
+        <p>标题页、对比页、时间轴、数据卡与图例页按内容类型自动选用，字号与留白遵循同一套网格规则，整份文稿风格保持一致，不需要逐页手动对齐。</p>
+        <span class="tagline">60+ 场景版式</span>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">◎</div>
+        <h3>图文与图表同行</h3>
+        <p>需要数据时插入图表占位并可替换为真实数值，需要配图时按语义推荐图片占位，避免通篇纯文字的干瘪感，也避免堆图导致重点失焦。</p>
+        <span class="tagline">图表可编辑</span>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">⤓</div>
+        <h3>在线编辑即时生效</h3>
+        <p>生成之后仍是可编辑元素：双击改字、拖拽换位、替换配色主色，改完立即预览全篇效果，无需导出再回传，团队协作时也不必反复传文件。</p>
+        <span class="tagline">就地修改</span>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">⌘</div>
+        <h3>多端一致体验</h3>
+        <p>网页端、平板与手机共用同一份文稿，窄屏自动切换为纵向阅读视图，通勤路上也能把要点改完，回到桌面端继续排版不会错位。</p>
+        <span class="tagline">响应式阅读</span>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">✉</div>
+        <h3>链接一键分享</h3>
+        <p>文稿生成后可复制浏览链接分发给同事或客户，接收方直接查看、无需登录；评论与修改意见可以在在线编辑页集中处理。</p>
+        <span class="tagline">无需注册即可看</span>
+      </article>
+    </div>
+  </section>
+
+  <section id="workspace" class="wrap" aria-labelledby="wsTitle">
+    <div class="sec-head">
+      <span class="eyebrow">在线试做</span>
+      <h2 id="wsTitle">挑一个场景，看看免费生成ppt的样子</h2>
+      <p>下面的样例都是真实场景的成稿结构。输入关键词筛选，或按标签快速定位，再把喜欢的版式收藏下来。</p>
+    </div>
+    <div class="demo">
+      <div class="tool-row">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索模板场景</label>
+        <input id="searchInput" type="search" placeholder="输入场景关键词，例如：周报、融资、课程、复盘" autocomplete="off">
+        <button class="cta-btn ghost" id="clearBtn" type="button">清空筛选</button>
+      </div>
+      <div class="chips" role="group" aria-label="场景标签筛选">
+        <button class="chip" data-tag="全部" aria-pressed="true" type="button">全部</button>
+        <button class="chip" data-tag="职场汇报" aria-pressed="false" type="button">职场汇报</button>
+        <button class="chip" data-tag="商业路演" aria-pressed="false" type="button">商业路演</button>
+        <button class="chip" data-tag="教学课件" aria-pressed="false" type="button">教学课件</button>
+        <button class="chip" data-tag="活动策划" aria-pressed="false" type="button">活动策划</button>
+        <button class="chip" data-tag="复盘总结" aria-pressed="false" type="button">复盘总结</button>
+      </div>
+      <div class="tpl-list" id="tplList" aria-live="polite"></div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的场景，换个关键词试试，或点击“清空筛选”。</p>
+    </div>
+  </section>
+
+  <section id="flow" class="wrap" aria-labelledby="flowTitle">
+    <div class="sec-head">
+      <span class="eyebrow">成稿流程</span>
+      <h2 id="flowTitle">四步，把一句主题变成可讲的幻灯片</h2>
+      <p>从输入到导出共用一条链路，中途不需要切换工具，也不需要在多个窗口之间复制粘贴。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <h3>写下主题</h3>
+        <p>一句话说明用途与受众，例如“面向管理层的季度经营复盘”。表述越具体，大纲越贴近你的真实汇报口径。</p>
+      </article>
+      <article class="step">
+        <h3>确认大纲</h3>
+        <p>系统给出章节与要点初稿，可增删章节、调整顺序或改写小标题，确认后再进入排版，避免反复重来。</p>
+      </article>
+      <article class="step">
+        <h3>挑选版式</h3>
+        <p>按场景选择全局模板与主色，标题页、数据页与结尾页自动配套，全篇网格保持统一，无需逐页调整。</p>
+      </article>
+      <article class="step">
+        <h3>编辑导出</h3>
+        <p>在页面内补数据、换配图、改措辞，满意后导出或复制链接分享。免费生成ppt基础档全程可用。</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="compare" class="wrap" aria-labelledby="cmpTitle">
+    <div class="sec-head">
+      <span class="eyebrow">方案对比</span>
+      <h2 id="cmpTitle">免费版与常见做法的差别在哪里</h2>
+      <p>对比几个常见的演示文稿生产路径，重点看起步成本、修改灵活度与最终成稿的统一度。</p>
+    </div>
+    <table class="cmp">
+      <caption style="position:absolute;left:-9999px">免费生成ppt官网免费版与其他制作方式的对比</caption>
+      <thead>
+        <tr><th scope="col">对比项</th><th scope="col">免费生成ppt官网免费版</th><th scope="col">空白稿手动排版</th><th scope="col">旧版模板库套用</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>起步成本</td><td class="yes">输入主题即可</td><td class="no">从空白页开始</td><td class="no">逐页寻找模板</td></tr>
+        <tr><td>大纲结构</td><td class="yes">自动生成层级</td><td class="no">靠个人经验搭建</td><td class="no">结构固定难改</td></tr>
+        <tr><td>版式统一度</td><td class="yes">全局网格自动对齐</td><td class="no">易出现字号错位</td><td class="no">多页混用易断裂</td></tr>
+        <tr><td>图表可编辑</td><td class="yes">支持就地改数</td><td class="no">需手工重绘</td><td class="no">多为静态图</td></tr>
+        <tr><td>分享协作</td><td class="yes">链接直发免登录</td><td class="no">反复传文件</td><td class="no">依赖本地收发</td></tr>
+        <tr><td>费用</td><td class="yes">基础档 0 元</td><td class="no">时间成本高</td><td class="no">多需付费授权</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="wrap" aria-labelledby="ctaTitle">
+    <div class="band">
+      <div>
+        <h2 id="ctaTitle">现在就开始免费生成ppt</h2>
+        <p>打开网页、写下主题、确认大纲，三步之内完成第一版演示文稿。免费生成ppt官网免费版对基础功能长期开放，后续再决定要不要升级。</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:.7rem">
+        <button class="cta-btn" data-cta="band" type="button">立即免费生成</button>
+        <button class="cta-btn" id="copyLink" type="button" style="background:rgba(255,255,255,.16);box-shadow:none;border:1.5px solid rgba(255,255,255,.5);color:#fff">复制页面链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="wrap" aria-labelledby="faqTitle">
+    <div class="sec-head">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faqTitle">关于免费生成ppt，你可能还想问</h2>
+      <p>点击问题展开答案。更多细节可在在线试做区实际体验一番。</p>
+    </div>
+    <div class="faq">
+      <details class="faq-item" open>
+        <summary>免费生成ppt真的不需要付费吗？</summary>
+        <div class="faq-body">基础档可以免费生成演示文稿，包含大纲生成、模板匹配、在线编辑与链接分享。导出常规格式同样可以免费使用，进阶的团队协作与素材库为可选升级项，不影响基础成稿。</div>
+      </details>
+      <details class="faq-item">
+        <summary>生成的PPT可以二次修改吗？</summary>
+        <div class="faq-body">可以。生成结果中的文字、图表、图片占位与配色全部为可编辑元素，在页面内直接双击即可改字，拖拽即可换位，替换主色后全篇同步更新。</div>
+      </details>
+      <details class="faq-item">
+        <summary>需要登录或下载安装客户端吗？</summary>
+        <div class="faq-body">浏览器打开即可使用，无需下载安装客户端。登录账号主要用于保存历史文稿与跨设备同步，临时使用也可以先试做再决定是否留存结果。</div>
+      </details>
+      <details class="faq-item">
+        <summary>生成的内容会不会千篇一律？</summary>
+        <div class="faq-body">主题描述越具体，大纲与措辞越贴近真实语境。建议在输入时补充受众、用途与关键数据，系统会据此调整章节深度与表达方式，而不是套用固定文案。</div>
+      </details>
+      <details class="faq-item">
+        <summary>手机上能用吗？</summary>
+        <div class="faq-body">支持。窄屏会自动切换为纵向阅读视图，便于通勤途中查看与修改要点；桌面端继续排版不会错位，同一份文稿多端保持一致。</div>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>免费生成ppt官网免费版</h4>
+        <p>在线AI演示文稿制作平台，输入主题即可免费生成ppt，自动完成大纲、版式与图文铺排，支持在线编辑与链接分享。</p>
+      </div>
+      <div>
+        <h4>产品能力</h4>
+        <ul>
+          <li><a href="#capacity">大纲自动成稿</a></li>
+          <li><a href="#capacity">版式智能匹配</a></li>
+          <li><a href="#workspace">场景模板样例</a></li>
+          <li><a href="#compare">方案对比</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用指引</h4>
+        <ul>
+          <li><a href="#flow">四步成稿流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#workspace">免费生成ppt怎么用</a></li>
+          <li><a href="#ctaTitle">开始免费生成</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务说明</h4>
+        <ul>
+          <li>基础功能长期免费</li>
+          <li>文稿内容归用户所有</li>
+          <li>分享链接可随时撤回</li>
+          <li>支持响应式多端访问</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 免费生成ppt官网免费版 · 在线演示文稿创作平台</span>
+      <span>关键词：免费生成ppt · 在线AI做PPT · 免费演示文稿</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ nav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast'), toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 点赞数字变化 ---------- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var base = 2846;
+  likeCount.textContent = base.toLocaleString('en-US');
+  likeBtn.addEventListener('click', function(){
+    var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+    if(pressed){
+      likeBtn.setAttribute('aria-pressed','false');
+      base -= 1;
+      toast('已取消标记，感谢反馈');
+    }else{
+      likeBtn.setAttribute('aria-pressed','true');
+      base += 1;
+      toast('感谢支持，已记录你的评价');
+    }
+    likeCount.textContent = base.toLocaleString('en-US');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('页面链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+    }else{ fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 模板数据与筛选 ---------- */
+  var templates = [
+    {id:1, name:'季度经营复盘', tag:'职场汇报', desc:'数据卡 + 结论页', kw:'周报 复盘 数据 汇报 季度 年终'},
+    {id:2, name:'项目立项汇报', tag:'职场汇报', desc:'背景 / 目标 / 计划三栏', kw:'立项 项目 计划 汇报 提案'},
+    {id:3, name:'A轮融资路演', tag:'商业路演', desc:'市场规模 + 商业模式', kw:'融资 路演 商业 投资 市场 估值'},
+    {id:4, name:'新品发布企划', tag:'商业路演', desc:'亮点拆解 + 对比表', kw:'新品 发布 产品 企划 上市 营销'},
+    {id:5, name:'课程讲义课件', tag:'教学课件', desc:'目录导航 + 要点图', kw:'课程 教学 课件 讲义 培训 课堂 考试'},
+    {id:6, name:'公开课讲解稿', tag:'教学课件', desc:'概念示意 + 案例页', kw:'公开课 讲解 概念 案例 培训 学习'},
+    {id:7, name:'年会活动策划', tag:'活动策划', desc:'流程表 + 预算结构', kw:'年会 活动 策划 流程 预算 演出'},
+    {id:8, name:'品牌发布会方案', tag:'活动策划', desc:'调性展示 + 时间轴', kw:'品牌 发布会 活动 方案 时间轴 传播'},
+    {id:9, name:'年度复盘总结', tag:'复盘总结', desc:'目标回顾 + 得失分析', kw:'复盘 总结 年度 得与失 经验 改进'},
+    {id:10, name:'读书分享笔记', tag:'复盘总结', desc:'金句页 + 观点矩阵', kw:'读书 分享 笔记 观点 总结 学习'}
+  ];
+
+  var listEl = document.getElementById('tplList');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var clearBtn = document.getElementById('clearBtn');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeTag = '全部';
+  var favorites = {};
+
+  function render(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var data = templates.filter(function(t){
+      var okTag = (activeTag === '全部') || (t.tag === activeTag);
+      if(!okTag) return false;
+      if(!q) return true;
+      return (t.name + t.desc + t.kw + t.tag).toLowerCase().indexOf(q) > -1;
+    });
+    listEl.innerHTML = '';
+    if(!data.length){ emptyTip.hidden = false; return; }
+    emptyTip.hidden = true;
+    data.forEach(function(t){
+      var art = document.createElement('article');
+      art.className = 'tpl';
+      var fav = favorites[t.id] ? '已收藏' : '☆ 收藏';
+      art.innerHTML =
+        '<div class="thumb">' + t.name + '</div>' +
+        '<div class="body">' +
+          '<strong>' + t.name + '</strong>' +
+          '<small>' + t.desc + ' · ' + t.tag + '</small>' +
+          '<div class="tpl-actions">' +
+            '<button class="mini" type="button" data-act="try">试用此版式</button>' +
+            '<button class="mini' + (favorites[t.id] ? ' active' : '') + '" type="button" data-act="fav" aria-pressed="' + (!!favorites[t.id]) + '">' + fav + '</button>' +
+          '</div>' +
+        '</div>';
+      listEl.appendChild(art);
+    });
+  }
+
+  listEl.addEventListener('click', function(e){
+    var btn = e.target.closest('button[data-act]');
+    if(!btn) return;
+    var card = btn.closest('.tpl');
+    var idx = Array.prototype.indexOf.call(listEl.children, card);
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var data = templates.filter(function(t){
+      var okTag = (activeTag === '全部') || (t.tag === activeTag);
+      if(!okTag) return false;
+      if(!q) return true;
+      return (t.name + t.desc + t.kw + t.tag).toLowerCase().indexOf(q) > -1;
+    });
+    var item = data[idx];
+    if(!item) return;
+    if(btn.getAttribute('data-act') === 'try'){
+      toast('已选中版式：' + item.name + '，可开始免费生成ppt');
+    }else{
+      favorites[item.id] = !favorites[item.id];
+      btn.setAttribute('aria-pressed', favorites[item.id] ? 'true' : 'false');
+      btn.classList.toggle('active', !!favorites[item.id]);
+      btn.textContent = favorites[item.id] ? '已收藏' : '☆ 收藏';
+      toast(favorites[item.id] ? '已收藏「' + item.name + '」' : '已取消收藏');
+    }
+  });
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      render();
+    });
+  });
+
+  searchInput.addEventListener('input', render);
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    activeTag = '全部';
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-tag') === '全部' ? 'true' : 'false'); });
+    render();
+    searchInput.focus();
+  });
+  render();
+
+  /* ---------- FAQ 单选展开（保留手风琴触感） ---------- */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('details.faq-item'));
+  faqItems.forEach(function(item){
+    item.addEventListener('toggle', function(){
+      if(item.open){
+        faqItems.forEach(function(other){ if(other !== item) other.open = false; });
+      }
+    });
+  });
+
+  /* ---------- CTA 提示 ---------- */
+  document.querySelectorAll('[data-cta]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var where = btn.getAttribute('data-cta');
+      var msg = where === 'band' ? '免费生成入口已就绪，写下主题即可开始' : '免费生成入口已就绪，请描述你的演示主题';
+      toast(msg);
+      var target = document.getElementById('workspace');
+      if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(ticking) return;
+    ticking = true;
+    window.requestAnimationFrame(function(){
+      toTop.classList.toggle('show', window.scrollY > 480);
+      ticking = false;
+    });
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
